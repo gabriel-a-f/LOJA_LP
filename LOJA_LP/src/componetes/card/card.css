@@ -1,0 +1,6 @@
+.Imagem {
+  height: 200px;       /* ajuste conforme quiser */
+  width: 100%;         /* ocupa toda a largura do card */
+  object-fit: cover;   /* mantém proporção da imagem */
+  border-radius: 10px 10px 0 0; /* opcional */
+}
